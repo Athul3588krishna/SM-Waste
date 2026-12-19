@@ -4,6 +4,38 @@ EcoClean is a full-stack municipal waste reporting, dispatch, and cleanup verifi
 
 ---
 
+## Screenshots
+
+### Landing Page & Authentication
+
+![EcoClean Landing Page (Dark Mode)](docs/screenshots/home.png)
+
+| Landing Page (Light Mode) | Multi-Role Sign-In Portal |
+| :---: | :---: |
+| ![Landing Page Light Mode](docs/screenshots/home-light.png) | ![Multi-Role Sign-In Portal](docs/screenshots/login.png) |
+
+### Citizen Portal
+
+| Citizen Dashboard, Eco Leaderboard & Bulletins | Report Waste — AI Diagnosis & Leaflet Map |
+| :---: | :---: |
+| ![Citizen Dashboard](docs/screenshots/citizen-dashboard.png) | ![Report Waste](docs/screenshots/report-waste.png) |
+
+![Resolution Lifecycle Tracker & Before/After Verification](docs/screenshots/complaint-detail.png)
+
+### Admin Control Center
+
+![Admin Control Center — Incident Placement Map & Operations Ledger](docs/screenshots/admin-complaints.png)
+
+| Analytics & Worker Leaderboard | Staff & Cleaning Teams Manager |
+| :---: | :---: |
+| ![Admin Analytics](docs/screenshots/admin-analytics.png) | ![Admin Staff Manager](docs/screenshots/admin-staff.png) |
+
+### Field Sanitation Worker Hub
+
+![Worker Operations Portal — Payout Card, Before/After Proof & Live Map](docs/screenshots/worker-dashboard.png)
+
+---
+
 ## Features & Capabilities
 
 ### Citizen Portal & AI Waste Reporting
@@ -68,6 +100,7 @@ SM-Waste/
 │   └── .env.example            # Frontend environment template
 │
 ├── docs/
+│   ├── screenshots/            # Live application screenshots featured in this README
 │   ├── API_ENDPOINTS.md        # REST API endpoint reference
 │   ├── ARCHITECTURE.md         # System architecture and lifecycle flow
 │   └── DEPLOYMENT.md           # Production deployment checklist
